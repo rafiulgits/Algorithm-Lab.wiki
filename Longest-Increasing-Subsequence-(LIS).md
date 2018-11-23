@@ -1,3 +1,4 @@
+### `Example: arr[] = {10, 2, 1, 3, 5, 4, 6, 9, 8}`
 ```c
     for(int i=1; i<len; i++)
     {
@@ -15,3 +16,5 @@
         }
     }
 ```
+***
+### [Program Code](https://github.com/rafiulgits/Algorithm-Lab/blob/master/DP%20Topic/longest_increasing_subsequence.cpp)
