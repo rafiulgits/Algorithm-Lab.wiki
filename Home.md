@@ -3,3 +3,4 @@
 ## Pick item from this list
 * ### [Matrix Chain Multiplication](https://github.com/rafiulgits/Algorithm-Lab/wiki/Matrix-Chain-Multiplication)
 * ### [Coin Changing](https://github.com/rafiulgits/Algorithm-Lab/wiki/Coin-Changing-(Unlimited-Coin-Supply))
+* ### [Longest Increasing Subsequence (LIS)](https://github.com/rafiulgits/Algorithm-Lab/wiki/Longest-Increasing-Subsequence-(LIS))
