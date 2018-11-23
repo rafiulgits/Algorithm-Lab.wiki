@@ -47,5 +47,25 @@
 
 #### answer : 2 (LCS length)
 
+#### `Use backtrack for iterating the LCS string`
+```c
+    for(int i=len1,j=len2,index=table[len1][len2]; i!=0 && j!=0; )
+    {
+        if(str1.at(i-1) == str2.at(j-1))
+        {
+            // set the char in corresponding index
+            seq.at(index-1) = str1.at(i-1);
+            i--;
+            j--;
+            index--;
+
+        }
+        // check current value comes from which neighbor
+        else if(table[i][j-1] < table[i-1][j])
+            i--;
+        else
+            j--;
+    }
+```
 ***
 ### [Program Code](https://github.com/rafiulgits/Algorithm-Lab/blob/master/DP%20Topic/longest_common_subsequence.cpp)
