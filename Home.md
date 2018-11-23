@@ -1,4 +1,5 @@
 # Algorithm Wiki
+![](https://i.postimg.cc/x8yHqWLC/octocat.png)
 ## Pick item from this list
 * ### [Matrix Chain Multiplication](https://github.com/rafiulgits/Algorithm-Lab/wiki/Matrix-Chain-Multiplication)
 * ### [Coin Changing](https://github.com/rafiulgits/Algorithm-Lab/wiki/Coin-Changing-(Unlimited-Coin-Supply))
