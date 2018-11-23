@@ -1,1 +1,4 @@
-Welcome to the Algorithm-Lab wiki!
+# Algorithm Wiki
+## Pick item from this list
+* ### [Matrix Chain Multiplication](https://github.com/rafiulgits/Algorithm-Lab/wiki/Matrix-Chain-Multiplication)
+* ### [Coin Changing](https://github.com/rafiulgits/Algorithm-Lab/wiki/Coin-Changing-(Unlimited-Coin-Supply))
