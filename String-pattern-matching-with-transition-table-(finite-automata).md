@@ -63,3 +63,27 @@ state | `a` | `b` | `c` | pattern |
 `5` | 1 | 4 | 6 | **`c`** | 
 `6` | 7 | 0 | 0 | **`a`** | 
 `7` | 1 | 0 | 0 | `next iteration start` |
+
+***
+### text: `ababacababaca` : 
+#### There will 2 match for this text for this above pattern.
+#### `index=0` = `ababaca`babaca
+#### `index=6` = ababac`ababaca`
+```c
+    for(index=0; index<text_len; index++)
+    {
+        // update the matched pattern length from transition table
+        len = tabl[len][text[index]];
+        // whether matched pattern length equal with pattern length then match found
+        if(len == patt_len)
+        {
+            // print out the index from where match started
+            printf("Pattern match at index: %d\n",index-(patt_len-1));
+            // change the flag
+            flag = 1;
+        }
+    }
+```
+
+***
+### [Program Code](https://github.com/rafiulgits/Algorithm-Lab/blob/master/String%20Processing/string_pattern_matching_finite_automata.c)
