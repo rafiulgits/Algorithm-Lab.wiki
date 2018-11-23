@@ -32,5 +32,21 @@
 
 ***
 ### How the table is building
+
+Array | 10 | 2 | 1 | 3 | 5 | 4 | 6 | 9 | 8 |
+--- |--- |--- |--- |--- |--- |--- |--- |--- |--- |
+initial | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+compare with 10 | - | 1 | 1 | 1 | 1 | 1 | 1 |  1 | 1 |
+compare with 2 | - | - | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 
+compare with 1 | - | - | - | 2 | 2 | 2 | 2 | 2 | 2 |
+compare with 3 | - | - | - | - | 3 | 3 | 3 | 3 | 3 |
+compare with 5 | - | - | - | - | - | 3 | 4 | 4 | 4 |
+compare with 4 | - | - | - | - | - | - | 4 | 4 | 4 |
+compare with 6 | - | - | - | - | - | - | - | 5 | 5 |
+compare with 9 | - | - | - | - | - | - | - | - | 5 |
+**Final look** |`1`|`1`|`1`|`2`|`3`|`3`|`4`|`5`|`5`| 
+
+
+#### Here `-` indicate `no compare`
 ***
 ### [Program Code](https://github.com/rafiulgits/Algorithm-Lab/blob/master/DP%20Topic/longest_increasing_subsequence.cpp)
