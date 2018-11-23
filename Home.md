@@ -6,3 +6,4 @@
 * ### [Longest Increasing Subsequence (LIS)](https://github.com/rafiulgits/Algorithm-Lab/wiki/Longest-Increasing-Subsequence-(LIS))
 * ### [Longest Common Subsequence (LCS)](https://github.com/rafiulgits/Algorithm-Lab/wiki/Longest-Common-Subsequence-(LCS))
 * ### [String pattern matching with transition table (finite automata)](https://github.com/rafiulgits/Algorithm-Lab/wiki/String-pattern-matching-with-transition-table-(finite-automata))
+* ### [String pattern matching with KMP](https://github.com/rafiulgits/Algorithm-Lab/wiki/String-pattern-matching-with-KMP)
