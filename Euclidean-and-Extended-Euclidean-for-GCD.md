@@ -19,7 +19,7 @@
 ***
 
 ### Extended Euclidean algorithm is a reverse process of Euclidean algorithm. It says: `ax + by = GCD(p,q)`
-### More precisely extended Euclidean helps to find out `a` and `b`  for withdraw `p` and `q` with the help of `x` and `y`.
+### Extended Euclidean find out `a` and `b` for withdraw `p` and `q` with the help of `x` and `y`.
 
 #### Here `p =  81` and `q = 16`. Take `a1 = 1`, `a2 = 0` `b1 = 0`, `b2 = 1`. Find out others
 ### Steps:
