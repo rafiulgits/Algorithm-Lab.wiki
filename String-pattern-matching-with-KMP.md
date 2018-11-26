@@ -11,7 +11,7 @@
 * #### create an `index tracker` for tracking the prefix and initialize with `0`
 * #### follow up this sudo code:
   * #### iterate start from 1:
-  * #### if `pattern[iterator index]` matched with `pattern[tracker index]` then `iterate+=1` and `tracker+=1`  
+  * #### if `pattern[iterator index]` matched with `pattern[tracker index]` then `table[iterator index]=tracker+1` ,`iterate+=1` and `tracker+=1`  
   * #### else : 
     * ##### if `tarcker is zero` then `iterate+=1` else `tracker=table[tracker-1]`
 ```c
