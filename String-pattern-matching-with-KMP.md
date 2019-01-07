@@ -1,6 +1,6 @@
 ### Build up a prefix table for pattern `abcdabca`
 ***
-#### KMP method build up a prefix table for a particular pattern for reduce some initial checking.  
+#### KMP method build up a prefix table for a particular pattern to reducing some initial checking.  
 
 ### Steps for build up a prefix table:
 * #### create a 1D table size of `pattern.length` and fill the table with zeros
